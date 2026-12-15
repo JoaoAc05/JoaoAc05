@@ -17,11 +17,12 @@
 </summary>
 
 ### 🧠 Áreas de Atuação
-- Automação de processos (bots, fluxos e integrações)
-- Desenvolvimento backend e APIs
-- Sistemas para agronegócio (financeiro, fiscal, comercialização, logística e armazenagem)
-- Suporte técnico avançado e capacitação de usuários
-- Segurança e análise de logs (simulações, detecção de ataques, etc.)
+- Desenvolvimento de bots, automatização de rotinas e integração entre sistemas.
+- Criação e manutenção de aplicações desktop, sistemas web, serviços backend e APIs.
+- Desenvolvimento de soluções ERP voltadas à gestão financeira, fiscal, comercial, logística e armazenagem de grãos.
+- Ensino de computação, desenvolvimento de projetos e criação de ferramentas educacionais.
+- Prospecção tecnológica, propriedade intelectual e desenvolvimento de sistemas de apoio à decisão aplicados ao agronegócio.
+- Diagnóstico de problemas, resolução de incidentes e treinamento de usuários.
 
 ---
 
