@@ -1,6 +1,6 @@
 # Seja Bem Vindo Ao Perfil! ☕
 
-<img align="right" src="./assets/avatar-3d-animado.gif" width="400">
+<img align="right" src="./assets/avatar-3d-animado.gif" width="350">
 
 ### 🚀 Conheça Um Pouco Sobre Mim
 - 🔭 Atualmente trabalho na **RuralHub**, como programador Delphi atuando na manutenção e evolução dos ERPs
@@ -38,6 +38,6 @@
 ### 🌐 Vamos nos conectar?
 <div> 
   <a href="https://discord.gg/wk9RJDj5kz" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href="https://www.linkedin.com/in/joao-alves-cordeiro/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <a href="https://www.linkedin.com/in/joao-a-cordeiro/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
 </details>
