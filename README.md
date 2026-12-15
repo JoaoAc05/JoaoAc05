@@ -1,10 +1,7 @@
 # Seja Bem Vindo Ao Perfil! ☕
 
---- 
+<img align="right" src="./assets/avatar-3d-animado.gif" width="400">
 
-<img align="right" src="./assets/avatar-3d.png" width="300">
-
----
 ### 🚀 Conheça Um Pouco Sobre Mim
 - 🔭 Atualmente trabalho na **RuralHub**, como programador Delphi atuando na manutenção e evolução dos ERPs
 - 🗣️ Dou aula de **Matemática e Lógica Computacional**, **Computação Gráfica** e **Prototipação** na Unifasipe
