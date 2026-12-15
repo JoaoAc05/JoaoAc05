@@ -2,6 +2,13 @@
 
 --- 
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/JoaoAc05/JoaoAc05/main/profile-3d-contrib/profile-night-rainbow.svg" alt="Gráfico 3D de contribuições" />
+
+</div>
+
+---
 ### 🚀 Conheça Um Pouco Sobre Mim
 - 🔭 Atualmente trabalho na **RuralHub**, como programador Delphi atuando na manutenção e evolução dos ERPs
 - 🗣️ Dou aula de **Matemática e Lógica Computacional**, **Computação Gráfica** e **Prototipação** na Unifasipe
