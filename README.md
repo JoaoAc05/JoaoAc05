@@ -2,11 +2,7 @@
 
 --- 
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/JoaoAc05/JoaoAc05/main/profile-3d-contrib/profile-night-rainbow.svg" alt="Gráfico 3D de contribuições" />
-
-</div>
+<img align="right" src="./assets/avatar-3d.png" width="300">
 
 ---
 ### 🚀 Conheça Um Pouco Sobre Mim
