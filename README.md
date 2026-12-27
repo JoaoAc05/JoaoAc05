@@ -10,7 +10,7 @@
 - 📚 Graduado em **Análise e Desenvolvimento de Sistemas**
 - 🎓 **Mestrando** com ênfase em tecnologia e inovação (PROFNIT) 2026 - 2027
 
-### https://portfolio-7b0k.onrender.com
+### https://joaoac.com.br/
 <details>
 <summary>
   Ver mais...
